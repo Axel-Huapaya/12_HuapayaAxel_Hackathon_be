@@ -1,0 +1,16 @@
+nombre,apellido,correo,password,rol,fechaNacimiento,fechaContratacion
+Juan,Perez,juan.perez@agro.com,123456,Administrador,1990-05-15,2024-01-10
+Maria,Gomez,maria.gomez@agro.com,123456,Técnico,1995-08-22,2024-02-15
+Carlos,Lopez,carlos.lopez@agro.com,123456,Operario,1988-11-02,2024-03-01
+Ana,Martinez,ana.martinez@agro.com,123456,Operario,1992-04-30,2024-03-10
+Luis,Torres,luis.torres@agro.com,123456,Supervisor,1985-07-18,2024-04-05
+Rosa,Flores,rosa.flores@agro.com,123456,Técnico,1993-12-09,2024-04-20
+Pedro,Ramirez,pedro.ramirez@agro.com,123456,Operario,1991-03-25,2024-05-01
+Sofia,Vargas,sofia.vargas@agro.com,123456,Operario,1996-09-14,2024-05-15
+Miguel,Castillo,miguel.castillo@agro.com,123456,Técnico,1989-06-30,2024-06-01
+Lucia,Mendoza,lucia.mendoza@agro.com,123456,Supervisor,1987-01-22,2024-06-10
+Diego,Ramos,diego.ramos@agro.com,123456,Operario,1994-11-07,2024-07-01
+Elena,Cruz,elena.cruz@agro.com,123456,Técnico,1990-08-19,2024-07-15
+Fernando,Salinas,fernando.salinas@agro.com,123456,Operario,1986-04-03,2024-08-01
+Patricia,Huanca,patricia.huanca@agro.com,123456,Operario,1997-02-28,2024-08-20
+Roberto,Quispe,roberto.quispe@agro.com,123456,Administrador,1983-10-11,2024-09-05

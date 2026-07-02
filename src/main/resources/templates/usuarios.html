@@ -1,0 +1,141 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Reporte de Usuarios - Agro Pacayales</title>
+    <style type="text/css">
+        @page {
+            size: A4 portrait;
+            margin: 1.5cm;
+            @bottom-right {
+                content: "Página " counter(page) " de " counter(pages);
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 8pt;
+                color: #555555;
+            }
+            @bottom-left {
+                content: "Agro Pacayales S.A. - Reporte de Control Interno";
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                font-size: 8pt;
+                color: #555555;
+            }
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            font-size: 9pt;
+        }
+        .header {
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2E7D32;
+            padding-bottom: 10px;
+        }
+        .header h1 {
+            color: #2E7D32;
+            font-size: 20pt;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header p {
+            margin: 0;
+            color: #666666;
+            font-size: 9pt;
+        }
+        .meta-info {
+            margin-bottom: 20px;
+            background-color: #F1F8E9;
+            padding: 10px;
+            border-left: 4px solid #8BC34A;
+            border-radius: 4px;
+        }
+        .meta-info table {
+            width: 100%;
+        }
+        .meta-info td {
+            padding: 2px 5px;
+            font-size: 9pt;
+        }
+        .meta-label {
+            font-weight: bold;
+            color: #2E7D32;
+            width: 15%;
+        }
+        .report-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        .report-table th {
+            background-color: #2E7D32;
+            color: #ffffff;
+            font-weight: bold;
+            text-align: left;
+            padding: 8px 10px;
+            border: 1px solid #1B5E20;
+            font-size: 8.5pt;
+            text-transform: uppercase;
+        }
+        .report-table td {
+            padding: 8px 10px;
+            border: 1px solid #E0E0E0;
+            font-size: 8.5pt;
+        }
+        .report-table tr:nth-child(even) {
+            background-color: #F9F9F9;
+        }
+        .report-table tr:hover {
+            background-color: #F1F8E9;
+        }
+        .status-active {
+            color: #2E7D32;
+            font-weight: bold;
+        }
+        .status-inactive {
+            color: #C62828;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Agro Pacayales</h1>
+        <p>Reporte Oficial del Maestro de Usuarios</p>
+    </div>
+
+    <div class="meta-info">
+        <table>
+            <tr>
+                <td class="meta-label">Fecha de Reporte:</td>
+                <td>{{FECHA_REPORTE}}</td>
+                <td class="meta-label">Total Registros:</td>
+                <td>{{TOTAL_REGISTROS}}</td>
+            </tr>
+            <tr>
+                <td class="meta-label">Generado por:</td>
+                <td>Sistema de Control Agro Pacayales</td>
+                <td class="meta-label">Filtro:</td>
+                <td>Todos los Usuarios</td>
+            </tr>
+        </table>
+    </div>
+
+    <table class="report-table">
+        <thead>
+            <tr>
+                <th style="width: 8%;">ID</th>
+                <th style="width: 25%;">Nombre Completo</th>
+                <th style="width: 27%;">Correo Electrónico</th>
+                <th style="width: 12%;">Rol</th>
+                <th style="width: 13%;">F. Contratación</th>
+                <th style="width: 10%;">Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{TABLA_DATOS}}
+        </tbody>
+    </table>
+</body>
+</html>

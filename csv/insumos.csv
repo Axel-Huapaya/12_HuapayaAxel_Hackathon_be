@@ -1,0 +1,16 @@
+nombre,descripcion,precio,stock,unidadMedida,tipoInsumo,proveedor,presentacion
+Urea,Fertilizante nitrogenado para crecimiento,85.50,150,kg,Fertilizante,Fertisur,Saco 50kg
+Glifosato,Herbicida sistemico post-emergencia,120.00,80,L,Herbicida,Bayer,Galon 4L
+Sulfato de Cobre,Fungicida organico contra hongos,45.20,200,kg,Fungicida,Quimicos Peru,Saco 25kg
+Abono Organico Compuesto,Abono natural compostado,25.00,500,kg,Fertilizante,EcoAbono,Saco 50kg
+NPK 20-20-20,Fertilizante completo balanceado,95.00,120,kg,Fertilizante,Agroquimica SA,Saco 50kg
+Cipermetrina,Insecticida piretroide para plagas,75.00,60,L,Pesticida,Bayer,Frasco 1L
+Mancozeb,Fungicida preventivo de amplio espectro,55.00,90,kg,Fungicida,Syngenta,Bolsa 1kg
+Semilla Maiz Hibrido,Semilla certificada de alto rendimiento,280.00,40,bolsa,Semilla,SemillasElite,Bolsa 25kg
+Semilla Papa Canchan,Semilla seleccionada resistente a rancha,150.00,30,saco,Semilla,INIA,Saco 50kg
+Nitrato de Amonio,Fertilizante nitrogenado de rapida absorcion,70.00,180,kg,Fertilizante,Fertisur,Saco 50kg
+Imidacloprid,Insecticida sistemico para suelo,130.00,45,kg,Pesticida,Bayer,Bolsa 1kg
+Oxicloruro de Cobre,Fungicida de contacto para frutales,48.00,110,kg,Fungicida,Quimicos Peru,Bolsa 1kg
+Fosfato Diamonico DAP,Fertilizante fosforado para siembra,105.00,200,kg,Fertilizante,Agroquimica SA,Saco 50kg
+Semilla Esparrago UC-157,Semilla hibrida de exportacion,320.00,25,sobre,Semilla,HortaSeed,Sobre 1000 semillas
+Clorpirifos,Insecticida organofosforado de amplio espectro,65.00,70,L,Pesticida,Dow AgroSciences,Frasco 1L
